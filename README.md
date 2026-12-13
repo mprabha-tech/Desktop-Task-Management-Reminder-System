@@ -122,10 +122,10 @@ Project Type: Desktop Application
 ![Main Application](Screenshots/Application.png)
 
 ### 2. Task Added
-![Task Added](Screenshots/Task-Added.png)
+![Task Added](Screenshots/Add%20task.png)
 
 ### 3. Task Completion
-![Task Completion](Screenshots/Task-Completion.png)
+![Task Completion](Screenshots/completion.png)
 
 ### 4. Deadline Reminder
-![Deadline Reminder](Screenshots/Deadline.png)
+![Deadline Reminder](Screenshots/deadline.png)
