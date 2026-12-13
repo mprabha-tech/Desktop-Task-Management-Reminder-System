@@ -114,3 +114,18 @@ Project Title: Desktop Task Management and Reminder System
 Programming Language: Python
 
 Project Type: Desktop Application
+
+
+## Application Screenshots
+
+### 1. Main Application
+![Main Application](Screenshots/Application.png)
+
+### 2. Task Added
+![Task Added](Screenshots/Task-Added.png)
+
+### 3. Task Completion
+![Task Completion](Screenshots/Task-Completion.png)
+
+### 4. Deadline Reminder
+![Deadline Reminder](Screenshots/Deadline.png)
